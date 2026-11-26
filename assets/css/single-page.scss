@@ -28,54 +28,6 @@ section[id] {
   color: var(--global-text-color);
 }
 
-// Quick stats: three solid yellow tiles; hovering one inverts it to black with a
-// yellow number.
-.quick-stats {
-  display: flex;
-  gap: 4px;
-  margin: 3rem 0;
-
-  .stat-item {
-    flex: 1;
-    text-align: center;
-    padding: 1.5rem 1rem;
-    display: block;
-    color: var(--global-accent-text-color);
-    background: var(--global-accent-color);
-    text-decoration: none;
-    transition:
-      background-color 0.2s ease,
-      color 0.2s ease;
-
-    &:hover,
-    &:focus-visible {
-      text-decoration: none;
-      color: var(--global-accent-color);
-      background: #000;
-    }
-
-    span {
-      color: inherit;
-    }
-
-    .stat-number {
-      display: block;
-      font-size: 2.75rem;
-      font-weight: 700;
-      line-height: 1.1;
-      margin-bottom: 0.25rem;
-    }
-
-    .stat-label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-  }
-}
-
 // Section intro text
 .section-intro {
   font-size: 1.05rem;
@@ -379,18 +331,6 @@ section {
 
 // Responsive design
 @media (max-width: 768px) {
-  .quick-stats {
-    flex-direction: column;
-
-    .stat-item {
-      padding: 0.9rem 1rem;
-
-      .stat-number {
-        font-size: 2.25rem;
-      }
-    }
-  }
-
   .expertise-grid {
     grid-template-columns: 1fr;
   }
@@ -653,7 +593,6 @@ body {
     transform: none;
   }
 
-  .quick-stats .stat-item,
   .fixed-contact-icons a,
   #projects .card,
   #back-to-top,
@@ -662,21 +601,9 @@ body {
   }
 }
 
-// Dark theme: a page of yellow tiles would glare, so the stats become black tiles with
-// yellow numbers, and the highlighter turns into yellow text (light text on a yellow
-// stroke is hard to read).
+// Dark theme: the highlighter turns into yellow text (light text on a yellow stroke is
+// hard to read).
 :root[data-theme="dark"] {
-  .quick-stats .stat-item {
-    color: var(--global-accent-color);
-    background: #000;
-
-    &:hover,
-    &:focus-visible {
-      color: var(--global-accent-text-color);
-      background: var(--global-accent-color);
-    }
-  }
-
   .contribution-card .achievement-list li .highlight {
     color: var(--global-accent-color);
     background: none;

@@ -32,23 +32,6 @@ latest_posts:
 I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Laboratory for Simulation and Modelling</a>, Paul Scherrer Institute, Switzerland, specializing in computational fluid dynamics and nuclear thermal hydraulics. My research focuses on numerical simulations of multiphase flows, particularly Taylor bubble dynamics in counter-current turbulent flows and boiling phenomena.
 </div>
 
-{% comment %} Counted from papers.bib and resume.json at build time; submitted manuscripts are excluded. {% endcomment %}
-
-<div class="quick-stats">
-  <a class="stat-item" href="#publications">
-    <span class="stat-number">{% bibliography_count --query @*[status!=submitted] %}</span>
-    <span class="stat-label">Publications</span>
-  </a>
-  <a class="stat-item" href="#publications">
-    <span class="stat-number">{% bibliography_count --query @article[journal,status!=submitted] %}</span>
-    <span class="stat-label">Journal Articles</span>
-  </a>
-  <a class="stat-item" href="#cv">
-    <span class="stat-number">{{ site.data.resume.awards | size }}</span>
-    <span class="stat-label">Awards</span>
-  </a>
-</div>
-
 <section id="news" class="content-section">
 
 <h2><i class="fas fa-bullhorn" aria-hidden="true"></i> News</h2>
