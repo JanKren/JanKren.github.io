@@ -3,7 +3,7 @@ layout: page
 title: DNS vs. LES for Nuclear Thermal Hydraulics
 description: Comparative analysis of turbulent heat transfer in square duct with heated foil boundary conditions
 img: assets/img/publication_preview/DNSLESCoherent.jpg
-importance: 2
+importance: 5
 category: work
 status: Finished
 related_publications: true

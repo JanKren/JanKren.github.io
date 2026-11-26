@@ -3,7 +3,7 @@ layout: page
 title: Interface Tracking Algorithms for Multiphase Flow Analysis
 description: Image-processing algorithms that locate Taylor bubble interfaces in PIV-LIF and shadowgraphy images
 img: assets/img/publication_preview/TaylorExp.jpg
-importance: 3
+importance: 6
 status: Finished
 category: work
 related_publications: true

@@ -29,7 +29,7 @@ latest_posts:
 ---
 
 <div class="lead-text">
-I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Laboratory for Simulation and Modelling</a>, Paul Scherrer Institute, Switzerland, specializing in computational fluid dynamics and nuclear thermal hydraulics. My research focuses on numerical simulations of multiphase flows, particularly Taylor bubble dynamics in counter-current turbulent flows and boiling phenomena.
+I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Laboratory for Simulation and Modelling</a>, Paul Scherrer Institute, Switzerland, specializing in computational fluid dynamics and nuclear thermal hydraulics. My research focuses on interface-resolved simulations of boiling flows for nuclear fuel assemblies, on fission-product transport in lead-cooled reactors, and on multiphase flows such as Taylor bubbles in counter-current turbulent flow.
 </div>
 
 <section id="news" class="content-section">
@@ -70,7 +70,7 @@ I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Labora
   <div class="expertise-item">
     <i class="fas fa-atom" aria-hidden="true"></i>
     <h4>Nuclear Safety</h4>
-    <p>Turbulent heat transfer and conjugate heat transfer in reactor geometries</p>
+    <p>Turbulent and conjugate heat transfer in reactor geometries, and fission-product transport in lead-cooled reactors</p>
   </div>
   <div class="expertise-item">
     <i class="fas fa-server" aria-hidden="true"></i>
@@ -82,7 +82,7 @@ I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Labora
 <div class="impact-section">
   <div class="current-focus">
     <h4><i class="fas fa-bullseye" aria-hidden="true"></i> Current Focus</h4>
-    <p>I am developing first-principles boiling simulations with sharp-interface VOF methods on unstructured meshes, aimed at accurate predictions for nuclear industry applications.</p>
+    <p>I am developing first-principles boiling simulations with sharp-interface VOF methods on unstructured meshes, and carrying assembly-scale two-fluid solutions into interface-resolved simulations of spacer grids (BRIDGE). In the Euratom project LESTO I model fission-product release and deposition in lead-cooled reactors with coupled CFD and chemical equilibrium.</p>
   </div>
   <div class="collaboration-note">
     <h4><i class="fas fa-handshake" aria-hidden="true"></i> Open for Collaboration</h4>

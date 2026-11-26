@@ -3,7 +3,7 @@ layout: page
 title: Taylor Bubble Dynamics in Counter-Current Turbulent Flow
 description: Numerical and experimental investigation of Taylor bubble breakup and interface dynamics using LES and VOF methods
 img: assets/img/publication_preview/TaylorSim.jpeg
-importance: 1
+importance: 4
 category: work
 status: Finished
 related_publications: true
