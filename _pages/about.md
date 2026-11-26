@@ -94,7 +94,7 @@ I am a postdoctoral researcher at the <a href="https://www.psi.ch/en/lsm">Labora
 
 <section class="content-section">
 
-<h2><i class="fas fa-trophy" aria-hidden="true"></i> Key Contributions</h2>
+<h2><i class="fas fa-lightbulb" aria-hidden="true"></i> Research Highlights</h2>
 
 <div class="contribution-card">
   <h3><i class="fas fa-flask" aria-hidden="true"></i> Taylor Bubble Research</h3>
