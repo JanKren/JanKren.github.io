@@ -129,9 +129,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Reveal cards as they scroll into view (skipped when the visitor prefers reduced motion)
   if (!reduceMotion.matches && "IntersectionObserver" in window) {
-    const animateElements = document.querySelectorAll(
-      ".expertise-item, .contribution-card, .current-focus, .supervision-card, .projects .card"
-    );
+    const animateElements = document.querySelectorAll(".expertise-item, .contribution-card, .current-focus, .supervision-card, .projects .card");
 
     const observer = new IntersectionObserver(
       function (entries, obs) {
