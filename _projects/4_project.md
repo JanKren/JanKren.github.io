@@ -10,7 +10,7 @@ github: https://github.com/JanKren/tflows-unstructured-boiling
 related_publications: true
 ---
 
-BRAVA (_Boiling flow in Realistic fuel Assemblies: modelling and Validation of Advanced CFD codes_), funded by Swissnuclear in 2024–2025, developed CFD for boiling flows in nuclear fuel assemblies. Boiling is a multi-scale problem: individual bubbles form and detach at the heated rod surface, while safety questions concern the void distribution across a whole fuel assembly. The work continues in the [BRIDGE](/projects/6_project/) project.
+BRAVA (_Boiling flow in Realistic fuel Assemblies: modelling and Validation of Advanced CFD codes_), funded by Swissnuclear in 2024–2025, developed CFD for boiling flows in nuclear fuel assemblies. Boiling is a multi-scale problem: individual bubbles form and detach at the heated rod surface, while safety questions concern the void distribution across a whole fuel assembly. The work continues in the [BRIDGE]({% link _projects/6_project.md %}) project.
 
 ## Eulerian Simulations
 

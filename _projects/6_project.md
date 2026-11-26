@@ -8,7 +8,7 @@ category: work
 status: Ongoing
 ---
 
-BRIDGE (_Bridging Full-Assembly coarse CFD with Detailed Boiling Flow Simulation_), funded by Swissnuclear for 2026–2027, continues the [BRAVA](/projects/4_project/) project. It links the two scales of boiling in a fuel assembly. Two-fluid (Euler–Euler) CFD can simulate a whole assembly, but it depends on closures for the spacer-grid pressure drop and for how the vapour spreads across the bundle. At reactor pressure these closures can rarely be checked against measurements. Interface-resolved simulations need no such closures, but they can only cover a short section of a few sub-channels, and only if they start from a realistic two-phase state.
+BRIDGE (_Bridging Full-Assembly coarse CFD with Detailed Boiling Flow Simulation_), funded by Swissnuclear for 2026–2027, continues the [BRAVA]({% link _projects/4_project.md %}) project. It links the two scales of boiling in a fuel assembly. Two-fluid (Euler–Euler) CFD can simulate a whole assembly, but it depends on closures for the spacer-grid pressure drop and for how the vapour spreads across the bundle. At reactor pressure these closures can rarely be checked against measurements. Interface-resolved simulations need no such closures, but they can only cover a short section of a few sub-channels, and only if they start from a realistic two-phase state.
 
 ## The Bridge Between the Scales
 
