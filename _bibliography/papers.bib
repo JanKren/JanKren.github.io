@@ -5,7 +5,12 @@
 	journal = {Journal of Computational Physics},
 	year = {2026},
 	month = {December},
+	arxiv = {2612.26245},
 	status = {submitted},
+	eprint = {2612.26245},
+	archivePrefix = {arXiv},
+	primaryClass = {physics.comp-ph},
+	url = {https://arxiv.org/abs/2612.26245},
 	code = {https://github.com/JanKren/DLRAforCFD/tree/release},
 	runs = {https://github.com/JanKren/DLRAforCFD/tree/paper-runs},
 	abstract = {Simulating three-dimensional incompressible flow on a grid of N³ cells takes O(N³) memory and at least as many operations per time step. We keep the velocity components and the pressure of a staggered-grid (MAC) solver in low-rank Tucker form, with r one-dimensional basis functions per direction and a small core. Dynamical low-rank approximation (DLRA) evolves these functions with the flow, and no time step forms a full-grid array. Diffusion is integrated exactly, and the pressure correction acts on the low-rank factors. Only the convection must be sampled: the interpolatory variant evaluates it at r³ points and on r grid lines per direction, whereas the orthogonal variant, our accuracy reference, needs it on the whole grid. For the momentum step we prove stiffness-independent error bounds, and bound the divergence left by the pressure correction. We compare both variants with a full-order model (FOM) of the same discretization. At fixed rank, the time and memory of a step grow about linearly with N up to 4096³ cells. For the lid-driven cubic cavity at Re = 1000, the time-mean velocity at rank 24 is within 0.07\% of the full-order model on a 256³ grid, at 1/28 of its cost. On one core of a workstation, rank 24 runs the same flow on 1024³ cells in 54 minutes per unit of simulated time, against an estimated 10 days for the full-order model. A single step at rank 16 fits on 1.4×10¹⁷ cells, in 30 GiB against 4 EiB for the full-order fields.}
